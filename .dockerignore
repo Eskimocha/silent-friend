@@ -1,0 +1,39 @@
+# Drop install trees, VCS, and native build junk.
+# Keep public/ (including public/ort) and plugins/silent-friend-local-llm:
+# Next copies public/ into the static export, and package.json depends on
+# file:plugins/silent-friend-local-llm.
+
+node_modules
+.git
+.github
+.next
+out
+coverage
+.vercel
+.cache
+.DS_Store
+*.log
+*.pem
+*.tsbuildinfo
+.env
+.env.*
+
+# Root Capacitor projects only. A leading slash keeps
+# plugins/silent-friend-local-llm/ios and android/ in the context.
+/ios
+/android
+**/.gradle
+**/DerivedData
+**/Pods
+**/*.xcuserstate
+**/*.xcuserdata
+**/*.apk
+**/*.aab
+**/*.ipa
+**/*.hprof
+
+!public/
+!public/**
+!plugins/
+!plugins/silent-friend-local-llm/
+!plugins/silent-friend-local-llm/**

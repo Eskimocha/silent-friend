@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "personal-growth-trauma-repair",
+  "name": "个人成长 · 创伤后修复",
+  "summary": "你的情绪自己写",
+  "version": "2026-12-03",
+  "record": {
+    "intro": "把今天的事写在这里。",
+    "placeholderEmpty": "把今天的事写在这里。",
+    "placeholderContinue": "继续写。",
+    "verdictQuestion": "",
+    "verdictAccurate": "回应准确",
+    "verdictUnsuitable": "回应不合适",
+    "needActionLabel": "我需要具体做法"
+  },
+  "reply": {
+    "crisisLines": [
+      "你写下了很沉重的话。你的命重要，请立刻向人求助。",
+      "可以拨打下面的援助热线，也可以联系身边信任的人。"
+    ],
+    "crisisTerms": [
+      "不想活",
+      "想死",
+      "自杀",
+      "结束生命",
+      "活不下去",
+      "自我了断",
+      "割腕",
+      "跳楼",
+      "去死"
+    ],
+    "helpLines": [
+      "你写下需要帮助。这件事可以向外求援。",
+      "下面是可用的心理援助渠道，不必经过公司。"
+    ],
+    "helpTerms": [
+      "谁能帮我",
+      "我需要帮助",
+      "求助",
+      "救救我",
+      "我需要援助",
+      "帮帮我",
+      "心理援助"
+    ],
+    "rankTerms": [],
+    "acknowledgment": {
+      "summary": "你写下{brief}。",
+      "emotionKept": "你写下的感受是{feeling}。这里用{emotion}。",
+      "emotionOwn": "你写下的感受是{feeling}。",
+      "emotionOnly": "这里用{emotion}。",
+      "emotionUnnamed": "你没有写下感受，这里不另起名字。",
+      "responseNamed": "我想你可能{verb}到了{emotion}，就你写下的这些，有{emotion}说得通，谢谢你的倾述。",
+      "responseUnnamed": "你写下的是这些事。这里不另起一个感受的名字。",
+      "cues": [
+        {
+          "name": "恐惧",
+          "feelings": [
+            {
+              "term": "害怕",
+              "word": "害怕"
+            },
+            {
+              "term": "恐惧",
+              "word": "恐惧"
+            },
+            {
+              "term": "担心",
+              "word": "担心"
+            },
+            {
+              "term": "发慌",
+              "word": "慌"
+            },
+            {
+              "term": "很怕",
+              "word": "怕"
+            },
+            {
+              "term": "好怕",
+              "word": "怕"
+            }
+          ],
+          "meanings": [
+            "会被处理"
+          ]
+        },
+        {
+          "name": "愤怒",
+          "feelings": [
+            {
+              "term": "气得",
+              "word": "气"
+            },
+            {
+              "term": "很气",
+              "word": "气"
+            },
+            {
+              "term": "生气",
+              "word": "气"
+            },
+            {
+              "term": "气死",
+              "word": "气"
+            },
+            {
+              "term": "火大",
+              "word": "火"
+            },
+            {
+              "term": "恼火",
+              "word": "火"
+            },
+            {
+              "term": "愤怒",
+              "word": "愤怒"
+            }
+          ],
+          "meanings": [
+            "不公平"
+          ]
+        },
+        {
+          "name": "悲伤",
+          "feelings": [
+            {
+              "term": "想哭",
+              "word": "想哭"
+            },
+            {
+              "term": "难过",
+              "word": "难过"
+            },
+            {
+              "term": "伤心",
+              "word": "伤心"
+            },
+            {
+              "term": "悲伤",
+              "word": "悲伤"
+            },
+            {
+              "term": "悲痛",
+              "word": "悲痛"
+            }
+          ],
+          "meanings": [
+            "失去"
+          ]
+        },
+        {
+          "name": "厌恶",
+          "feelings": [
+            {
+              "term": "受不了",
+              "word": "受不了"
+            },
+            {
+              "term": "恶心",
+              "word": "恶心"
+            },
+            {
+              "term": "厌恶",
+              "word": "厌恶"
+            }
+          ],
+          "meanings": []
+        },
+        {
+          "name": "惊讶",
+          "feelings": [
+            {
+              "term": "没想到",
+              "word": "没想到"
+            },
+            {
+              "term": "愣住",
+              "word": "愣住"
+            },
+            {
+              "term": "惊讶",
+              "word": "惊讶"
+            }
+          ],
+          "meanings": []
+        }
+      ],
+      "ownWords": [
+        "委屈",
+        "羞耻",
+        "无力"
+      ]
+    },
+    "silence": {
+      "summary": "你写下{brief}，",
+      "response": "我……对不起，我无法准确理解这种情绪，你可以点「{verdictUnsuitable}」备注一下吗？"
+    }
+  },
+  "support": {
+    "title": "求助渠道",
+    "intro": "做法与故事已废弃。危机或求助回应会附上下列援助渠道。",
+    "options": [
+      {
+        "title": "（已废弃）一件今天能做完的小事",
+        "detail": "做法模块已废弃，此卡片不再使用。"
+      },
+      {
+        "title": "（已废弃）一个和你处境相近的故事",
+        "detail": "故事模块已废弃，此卡片不再使用。"
+      },
+      {
+        "title": "（已废弃）做法卡片占位",
+        "detail": "做法模块已废弃；请看下方 channels 求助渠道。"
+      }
+    ],
+    "actions": [],
+    "stories": [],
+    "channels": [
+      {
+        "name": "全国统一心理援助热线",
+        "phone": "12356",
+        "note": "国家卫生健康委设置的全国统一号码；2025年5月1日起各地已接通，可直接拨打"
+      },
+      {
+        "name": "希望24热线",
+        "phone": "400-161-9995",
+        "note": "24小时生命危机干预；学生专线按1，抑郁与自伤防治按2，生命热线按3"
+      },
+      {
+        "name": "北京心理危机研究与干预中心",
+        "phone": "010-82951332",
+        "note": "24小时；座机也可拨打 800-810-1117"
+      }
+    ]
+  },
+  "brief": {
+    "situation": "",
+    "constraints": ""
+  },
+  "recordReminder": {
+    "enabled": true,
+    "maxPerDay": 1,
+    "quietHoursStartHour": 23,
+    "quietHoursEndHour": 9,
+    "title": "写一条记录？",
+    "body": "想记的时候写一笔就好。"
+  },
+  "inferenceExamples": [
+    {
+      "userText": "他表扬了我。",
+      "emotion": "开心"
+    },
+    {
+      "userText": "他给我穿小鞋。",
+      "emotion": "愤怒"
+    },
+    {
+      "userText": "我很害怕明天的谈话。",
+      "emotion": "害怕"
+    },
+    {
+      "userText": "拖了很久的报告写完了。",
+      "emotion": "放松"
+    },
+    {
+      "userText": "被领导当众批评了。",
+      "emotion": "委屈"
+    },
+    {
+      "userText": "周会排名又是最后。",
+      "emotion": "失落"
+    },
+    {
+      "userText": "做什么都提不起劲。",
+      "emotion": "郁闷"
+    },
+    {
+      "userText": "她告诉我，她喜欢我。",
+      "emotion": "开心"
+    },
+    {
+      "userText": "他张口就骂我废物。",
+      "emotion": "愤怒"
+    },
+    {
+      "userText": "妈妈给我寄了吃的。",
+      "emotion": "感动"
+    },
+    {
+      "userText": "他最爱问：你是不是有病。",
+      "emotion": "委屈"
+    },
+    {
+      "userText": "他对我关怀备至。",
+      "emotion": "欣慰"
+    },
+    {
+      "userText": "最好的朋友搬走了。",
+      "emotion": "难过"
+    },
+    {
+      "userText": "她忽视我的感受。",
+      "emotion": "委屈"
+    },
+    {
+      "userText": "明天要交的报告还没动笔。",
+      "emotion": "焦虑"
+    }
+  ],
+  "examples": [
+    {
+      "userText": "周会排名又是最后。新领导看我的眼神就两秒。我中午没出去，在工位把便当吃完了。",
+      "replyText": "新领导看你的眼神是两秒。便当是在工位吃完的。",
+      "kind": "restatement"
+    }
+  ],
+  "poster": {
+    "artSrc": "/art/crown.svg",
+    "artAlt": "皇冠",
+    "titleLines": [
+      "KEEP",
+      "CALM"
+    ],
+    "bridge": "AND",
+    "footerLines": [
+      "CARRY",
+      "ON"
+    ],
+    "chinese": "淡定，加油！",
+    "note": "原型是 1939 年英国为二战印制的动员海报，当年没有公开张贴，2000 年重新被发现后流传开来。"
+  }
+}

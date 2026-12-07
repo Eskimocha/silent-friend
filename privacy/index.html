@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · 寂静的朋友</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      background: #f6f3ec;
+      color: #1c1915;
+      font: 17px/1.7 "Songti SC", "Source Han Serif SC", "Noto Serif SC", serif;
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: 1.75rem; font-weight: 600; letter-spacing: 0.04em; margin: 0 0 0.25rem; }
+    .meta { color: #5c564c; font-size: 0.95rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 0.5rem; }
+    p, li { margin: 0.4rem 0; }
+    ul { padding-left: 1.2rem; }
+    a { color: #3d4a32; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>隐私政策</h1>
+  <p class="meta">寂静的朋友<br>生效日期：2026年12月3日</p>
+
+  <p>寂静的朋友（下称「本应用」）由开发者方楷提供。本政策说明本应用如何处理与你有关的信息。本应用不要求注册账号，不接入广告或追踪 SDK。你写下的内容留在这台设备上。</p>
+
+  <h2>留在这台设备上的内容</h2>
+  <p>下列内容只保存在你正在使用的这台设备上，不会上传到开发者的服务器：</p>
+  <ul>
+    <li>你写下的原文、本机模型给出的回应，以及你对回应的反馈（包括「回应不合适」时写下的真实感受）</li>
+    <li>当前选用的模板、本机模型文件，以及为绘制情绪节律而保存在记录上的情绪词</li>
+    <li>你在本机更改的设置</li>
+  </ul>
+  <p>卸载本应用会删除这些本机数据。本应用不提供 iCloud 同步，也不把记录备份到开发者处。换模板只改变当前看到的记录范围，不会把旧记录传出设备。</p>
+
+  <h2>本机推理</h2>
+  <p>回应和情绪词由设备上的小模型完成。你写下的正文不会被发送到服务器做生成或分析。</p>
+  <p>首次使用某个模型时，本应用会从模型文件的公开分发地址（如 ModelScope、Hugging Face 或其镜像）下载权重到本机。这次下载不包含你的原文。提供这些文件的网站会按它们自己的政策处理连接信息（例如 IP 地址）。权重下载完成后，推理在本机进行。</p>
+
+  <h2>模板</h2>
+  <p>本应用内置模板，没有网络时也可以使用。若配置了模板列表地址，本应用只会下载模板文案与词表，不会把你的正文回传。</p>
+
+  <h2>权限</h2>
+  <ul>
+    <li>本地通知：仅在你愿意接收「写一条记录」一类提醒时使用。提醒由系统在本机触发，不经过开发者的推送服务器。</li>
+    <li>网络：用于下载模型权重和模板列表。不用于上传记录。</li>
+  </ul>
+  <p>本应用不使用 Face ID、通讯录、定位、麦克风或相机。导出由你主动发起；若你通过系统分享保存图片或文件，是否写入相册由你在系统界面里决定，本应用不会在后台写入相册。</p>
+
+  <h2>我们不收集的信息</h2>
+  <ul>
+    <li>不要求姓名、手机号、邮箱或账号</li>
+    <li>不接入广告、不跨应用追踪、不出售个人信息</li>
+    <li>不接入第三方崩溃统计或行为分析</li>
+    <li>不把记录用于训练模型</li>
+  </ul>
+  <p>危机或求助提示只在本机根据模板文案展示。本应用不会自动把你写下的内容发给援助机构。</p>
+
+  <h2>儿童</h2>
+  <p>本应用不是面向 13 岁以下儿童的服务，也不会明知地收集儿童的个人信息。若你认为有此类信息被保存在设备上，卸载应用即可从本机删除。</p>
+
+  <h2>政策变更</h2>
+  <p>若本应用开始把记录上传、要求账号，或接入分析与广告，会先更新本页并注明新的生效日期。在那之前，以上范围不变。</p>
+
+  <h2>联系</h2>
+  <p>对本政策有疑问，请写信至 <a href="mailto:kaiak.fang@gmail.com">kaiak.fang@gmail.com</a>。</p>
+</main>
+</body>
+</html>
