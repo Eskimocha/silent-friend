@@ -1,0 +1,47 @@
+import type { NextConfig } from "next";
+
+/** Capacitor 静态导出：npm run build:ios → out/ → npx cap sync ios */
+const capacitor = process.env.CAPACITOR === "1";
+
+const nextConfig: NextConfig = {
+  ...(capacitor
+    ? {
+        output: "export" as const,
+        images: { unoptimized: true },
+        trailingSlash: true,
+      }
+    : {
+        allowedDevOrigins: ["127.0.0.1"],
+        cacheComponents: true,
+        partialPrefetching: true,
+        async headers() {
+          return [
+            {
+              // WordPress / 博客 iframe 引用嵌入页；投票在 iframe 内同源完成。
+              // 只设 CSP frame-ancestors，不设 X-Frame-Options（避免与 * 冲突）。
+              source: "/embed",
+              headers: [{ key: "Content-Security-Policy", value: "frame-ancestors *" }],
+            },
+            {
+              source: "/embed/:path*",
+              headers: [{ key: "Content-Security-Policy", value: "frame-ancestors *" }],
+            },
+          ];
+        },
+      }),
+  serverExternalPackages: ["@huggingface/transformers", "onnxruntime-node", "@electric-sql/pglite", "pg"],
+  turbopack: {
+    resolveAlias: {
+      sharp: "./src/lib/empty.ts",
+      "onnxruntime-node": "./src/lib/empty.ts",
+    },
+    rules: {
+      "*.css": {
+        loaders: ["@tailwindcss/turbopack"],
+        as: "*.css",
+      },
+    },
+  },
+};
+
+export default nextConfig;

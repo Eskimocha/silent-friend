@@ -1,0 +1,12 @@
+node_modules
+.next
+.out
+out
+.git
+.capacitor-api-hold
+android
+ios
+*.md
+!docs/gallery-deploy.md
+.env*
+npm-debug.log*
