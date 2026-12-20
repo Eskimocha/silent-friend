@@ -1,0 +1,15 @@
+node_modules
+.next
+.out
+out
+.git
+.capacitor-api-hold
+android
+ios
+.pglite
+data
+*.md
+!docs/gallery-deploy.md
+.env*
+deploy-config.json
+npm-debug.log*

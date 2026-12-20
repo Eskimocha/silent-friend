@@ -1,0 +1,27 @@
+{
+  "name": "@silent-friend/local-llm",
+  "version": "0.1.0",
+  "description": "iOS native on-device LLM bridge (llama.cpp / MLX hook) for 寂静的朋友",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "ios/Sources",
+    "Package.swift",
+    "SilentfriendLocalLlm.podspec",
+    "src/"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=8.0.0"
+  },
+  "license": "UNLICENSED"
+}

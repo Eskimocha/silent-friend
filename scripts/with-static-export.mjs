@@ -1,0 +1,54 @@
+/**
+ * iOS / Android 静态导出不能带会读请求的接口。
+ * 构建时先把 src/app/api 挪开，结束后放回来。网页版 next dev / next start 仍使用这些接口。
+ */
+import { spawn } from "node:child_process";
+import { access, rename } from "node:fs/promises";
+import path from "node:path";
+
+const root = process.cwd();
+const apiDir = path.join(root, "src", "app", "api");
+const holdDir = path.join(root, ".capacitor-api-hold");
+const platform = process.argv[2];
+
+if (platform !== "ios" && platform !== "android") {
+  console.error("用法：node scripts/with-static-export.mjs ios|android");
+  process.exit(1);
+}
+
+async function exists(target) {
+  try {
+    await access(target);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function run(command, args, env) {
+  return new Promise((resolve, reject) => {
+    const child = spawn(command, args, { stdio: "inherit", env });
+    child.on("error", reject);
+    child.on("exit", (code) => {
+      if (code === 0) resolve();
+      else reject(new Error(`${command} 退出码 ${code}`));
+    });
+  });
+}
+
+let moved = false;
+try {
+  if (await exists(holdDir)) {
+    throw new Error("上次静态导出没有把接口目录放回去。请先处理 .capacitor-api-hold。");
+  }
+  if (await exists(apiDir)) {
+    await rename(apiDir, holdDir);
+    moved = true;
+  }
+  await run("npx", ["next", "build"], { ...process.env, CAPACITOR: "1" });
+  await run("npx", ["cap", "sync", platform], process.env);
+} finally {
+  if (moved && (await exists(holdDir)) && !(await exists(apiDir))) {
+    await rename(holdDir, apiDir);
+  }
+}

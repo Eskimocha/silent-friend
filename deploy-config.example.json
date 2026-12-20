@@ -1,0 +1,11 @@
+{
+  "repo_url": "https://github.com/Eskimocha/silent-friend",
+  "service_name": "silent-friend",
+  "branch": "ai-builders-node-20261220",
+  "port": 8000,
+  "env_vars": {
+    "NODE_ENV": "production",
+    "DATABASE_URL": "postgresql://USER:PASSWORD@HOST/DB?sslmode=require",
+    "CASE_ADMIN_TOKEN": "replace-with-a-long-random-string"
+  }
+}

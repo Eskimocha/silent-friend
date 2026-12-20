@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">寂静的朋友</string>
+    <string name="title_activity_main">寂静的朋友</string>
+    <string name="package_name">com.silentfriend.app</string>
+    <string name="custom_url_scheme">com.silentfriend.app</string>
+</resources>
